@@ -34,25 +34,25 @@ reasons.
 
 For example:
 
-  /tumbleweed/repo/oss/
+    /tumbleweed/repo/oss/
 
 Becomes:
 
-  /20161129/tumbleweed/repo/oss/
+    /20161129/tumbleweed/repo/oss/
 
 Given the different structures of the main openSUSE Tumbleweed product repo vs
 a home/devel repo structure this avoid unnecessary complications.
 
-  /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/
+    /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/
 
 Becomes:
 
-  /20161129/repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/
+    /20161129/repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/
 
 Instead of:
 
-  /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/20161129/
-  /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed_snapshot/20161129/
+    /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed/20161129/
+    /repositories/home:/boombatower:/snapshot/openSUSE_Tumbleweed_snapshot/20161129/
 
 This structure also pairs well with the code strategy since it ended up making
 sense to keep the code out of the existing publishing workflows. As such the
@@ -120,7 +120,7 @@ into the neighborhood of recent snapshots. Alternatively, my
 boombatower/opensuse:tumbleweed is rebuilt once weekly and as such should
 provide a recent starting point.
 
-  docker run -it boombatower/opensuse:tumbleweed /bin/bash
+    docker run -it boombatower/opensuse:tumbleweed /bin/bash
 
 Add --rm if you would like it to automatically disappear after exiting.
 
