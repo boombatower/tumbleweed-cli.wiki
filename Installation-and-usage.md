@@ -1,4 +1,4 @@
-Tumbleweed CLI allows one to interact with Tumbleweed snapshot repositories created by [tumbleweed-snapshot](/boombatower/tumbleweed-snapshot). Both are currently in early prototype phase and are not officially supported in any way so use at your own risk. The original idea proposal can be found in the [opensuse-factory list archive](https://lists.opensuse.org/opensuse-factory/2016-10/msg00591.html).
+Tumbleweed CLI allows one to interact with Tumbleweed snapshot repositories created by [tumbleweed-snapshot](/boombatower/tumbleweed-snapshot). Both are currently in early prototype phase and are not officially supported in any way so use at your own risk. The original idea proposal can be found in the [opensuse-factory list archive](https://lists.opensuse.org/opensuse-factory/2016-10/msg00591.html) and the [prototype announcement](https://lists.opensuse.org/opensuse-factory/2016-12/msg00025.html).
 
 The prototype makes changes to `zypper` repos and also provides convenience calls to `zypper ref` and `zypper dup`.
 
