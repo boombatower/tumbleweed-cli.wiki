@@ -1,11 +1,10 @@
-Tumbleweed CLI allows one to interact with Tumbleweed snapshot repositories created by [tumbleweed-snapshot](/boombatower/tumbleweed-snapshot). Both are currently in early prototype phase and are not officially supported in any way so use at your own risk. The original idea proposal can be found in the [opensuse-factory list archive](https://lists.opensuse.org/opensuse-factory/2016-10/msg00591.html) and the [prototype announcement](https://lists.opensuse.org/opensuse-factory/2016-12/msg00025.html).
+Tumbleweed CLI allows one to interact with Tumbleweed snapshot repositories created by [tumbleweed-snapshot](/boombatower/tumbleweed-snapshot). Both are currently hosted by myself using AWS S3 and are not officially supported. The original idea proposal can be found in the [opensuse-factory list archive](https://lists.opensuse.org/opensuse-factory/2016-10/msg00591.html) and the [prototype announcement](https://lists.opensuse.org/opensuse-factory/2016-12/msg00025.html).
 
 The prototype makes changes to `zypper` repos and also provides convenience calls to `zypper ref` and `zypper dup`.
 
 # Installation
 
 ```
-zypper addrepo -p 105 http://download.opensuse.org/repositories/home:boombatower:snapshot/openSUSE_Tumbleweed/ tw-snapshot
 zypper in tumbleweed-cli
 ```
 
@@ -94,9 +93,7 @@ revert 4 repos? [y/n] (y): y
 ```
 
 ```
-$ tumbleweed list-repos
-http://snapshot.tumbleweed.boombatower.com:13372/20161129/debug/tumbleweed/repo/oss/ (tw-debug)
-http://snapshot.tumbleweed.boombatower.com:13372/20161129/source/tumbleweed/repo/oss/ (tw-source)
-http://snapshot.tumbleweed.boombatower.com:13372/20161129/tumbleweed/repo/non-oss/ (tw-non-oss)
-http://snapshot.tumbleweed.boombatower.com:13372/20161129/tumbleweed/repo/oss/ (tw-oss)
+$ zypper lr -EU
+20 | non-oss       | non-oss       | Yes     | (r ) Yes  | No      | http://download.tumbleweed.boombatower.com/20180222/repo/non-oss                                                                                                                        
+24 | oss           | oss           | Yes     | (r ) Yes  | No      | http://download.tumbleweed.boombatower.com/20180222/repo/oss
 ```
