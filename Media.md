@@ -1,0 +1,2 @@
+- [Introduction to openSUSE Tumbleweed Snapshots](https://www.youtube.com/watch?v=CSXRreUjiIc)
+- [openSUSE Conference 2018 - Tumbleweed Snapshots: Rolling With You](https://www.youtube.com/watch?v=CRszp1p47BM)
